@@ -1,5 +1,7 @@
 # 🏏 Spirit11 - Fantasy Cricket Platform
 
+[![CI](https://github.com/geemalfernando/SpiritX_--code-KARAYO_2/actions/workflows/ci.yml/badge.svg)](https://github.com/geemalfernando/SpiritX_--code-KARAYO_2/actions/workflows/ci.yml)
+
 Spirit11 is a fantasy cricket platform built using **MERN Stack** (MongoDB, Express.js, React, Node.js) with **SQLite3** as the database. It allows users to create teams, participate in fantasy leagues, track player performance, and compete on leaderboards.
 
 ## 🚀 Features
@@ -40,8 +42,7 @@ fantasy-cricket-platform
 │   │   ├── /pages (App pages)
 │   │   ├── App.js
 │   │   └── index.js
-│   ├── package.json
-│   └── .env
+│   └── package.json
 │
 ├── /backend
 │   ├── /controllers
@@ -50,7 +51,7 @@ fantasy-cricket-platform
 │   ├── /middleware
 │   ├── server.js
 │   ├── package.json
-│   └── .env
+│   └── .env.example
 ```
 
 ---
