@@ -1,9 +1,10 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "check": "node -e \"require('child_process').execSync('git ls-files \\\"*.js\\\"',{encoding:'utf8'}).split('\\\\n').filter(Boolean).forEach(f=>require('child_process').execSync('node --check '+f,{stdio:'inherit'}))\""
   },
   "keywords": [],
   "author": "",
